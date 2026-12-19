@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agricultural Information Hub</title>
+<meta name="description" content="Farming guides, crop details and pest control strategies for farmers and agriculture enthusiasts.">
+<meta name="keywords" content="agriculture, farming guides, crops, pest control, IPM, farmers">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Agricultural Information Hub","description":"Farming guides, crop details and pest control strategies"}
+</script>
+</head>
+<body>
+<header>
+<div class="bar">
+<h1>Agricultural Information Hub</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#guides">Farming Guides</a>
+<a href="#crops">Crop Details</a>
+<a href="#pests">Pest Control</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+<section id="home" class="hero">
+<h2>Grow Better. Harvest More.</h2>
+<p>The Agricultural Information Hub is a resource for farmers and agriculture enthusiasts. Find farming guides, crop information and pest control help in one place.</p>
+<div class="grid featured">
+<a class="card" href="#guides"><h3>Farming Guides</h3><p>Step-by-step help for every season.</p></a>
+<a class="card" href="#crops"><h3>Crop Details</h3><p>Varieties, soil and harvesting.</p></a>
+<a class="card" href="#pests"><h3>Pest Control</h3><p>Protect crops, trees and livestock.</p></a>
+</div>
+</section>
+<section id="guides" class="wrap">
+<h2>Farming Guides</h2>
+<label>Show category:
+<select onchange="filterItems('guide', this.value)">
+<option value="all">All</option>
+<option value="Crop">Crop type</option>
+<option value="Season">Season</option>
+<option value="Method">Farming method</option>
+</select>
+</label>
+<div class="grid">
+<div class="guide card" data-type="Crop">
+<span class="badge">Crop type</span>
+<h3>How to Grow Rice</h3>
+<ol>
+<li>Prepare the field and level the soil.</li>
+<li>Sow seeds in a seedbed.</li>
+<li>Transplant seedlings after 3 to 4 weeks.</li>
+<li>Keep water in the field and remove weeds.</li>
+<li>Harvest when the grains turn golden.</li>
+</ol>
+<p class="tip">Tip: Use clean and healthy seeds.</p>
+</div>
+<div class="guide card" data-type="Season">
+<span class="badge">Season</span>
+<h3>Winter Vegetable Farming</h3>
+<ol>
+<li>Choose vegetables that grow in cool weather.</li>
+<li>Prepare raised beds in October or November.</li>
+<li>Sow seeds and water lightly every day.</li>
+<li>Add compost after two weeks.</li>
+</ol>
+<p class="tip">Tip: Water in the morning.</p>
+</div>
+<div class="guide card" data-type="Method">
+<span class="badge">Farming method</span>
+<h3>Organic Farming</h3>
+<ol>
+<li>Make compost from plant waste and cow dung.</li>
+<li>Spread compost on the field before planting.</li>
+<li>Rotate crops every season.</li>
+<li>Do not use chemical fertilizer.</li>
+</ol>
+<p class="tip">Tip: Keep records of what you plant each season.</p>
+</div>
+</div>
+</section>
+<section id="crops" class="wrap alt">
+<h2>Crop Details</h2>
+<label>Show category:
+<select onchange="filterItems('crop', this.value)">
+<option value="all">All</option>
+<option value="Grains">Grains</option>
+<option value="Fruits">Fruits</option>
+<option value="Vegetables">Vegetables</option>
+<option value="Cash">Cash crops</option>
+</select>
+</label>
+<div class="grid">
+<div class="crop card" data-type="Grains">
+<img src="rice.jpg" alt="Rice">
+<span class="badge">Grains</span>
+<h3>Rice</h3>
+<p><b>Varieties:</b> Aus, Aman, Boro</p>
+<p><b>Cultivation:</b> Grown by transplanting seedlings in flooded fields.</p>
+<p><b>Soil:</b> Clay or loamy soil that holds water.</p>
+<p><b>Harvesting:</b> Cut the plants when 80 percent of grains are golden.</p>
+<p><b>Nutrition:</b> Rich in carbohydrates.</p>
+<p><b>Uses:</b> Food, rice flour, animal feed.</p>
+</div>
+<div class="crop card" data-type="Fruits">
+<img src="mango.jpg" alt="Mango">
+<span class="badge">Fruits</span>
+<h3>Mango</h3>
+<p><b>Varieties:</b> Himsagar, Langra, Fazli</p>
+<p><b>Cultivation:</b> Plant grafted saplings at the start of the rainy season.</p>
+<p><b>Soil:</b> Deep, well drained loamy soil.</p>
+<p><b>Harvesting:</b> Pick the fruit when it is mature, in summer.</p>
+<p><b>Nutrition:</b> Rich in vitamin A and vitamin C.</p>
+<p><b>Uses:</b> Eaten fresh, juice, pickle.</p>
+</div>
+<div class="crop card" data-type="Vegetables">
+<img src="tomato.jpg" alt="Tomato">
+<span class="badge">Vegetables</span>
+<h3>Tomato</h3>
+<p><b>Varieties:</b> Roma, Cherry, Hybrid</p>
+<p><b>Cultivation:</b> Grow seedlings first, then plant them in rows.</p>
+<p><b>Soil:</b> Sandy loam with good drainage.</p>
+<p><b>Harvesting:</b> Pick when the fruit turns red.</p>
+<p><b>Nutrition:</b> Rich in vitamin C.</p>
+<p><b>Uses:</b> Salad, curry, sauce.</p>
+</div>
+<div class="crop card" data-type="Cash">
+<img src="jute.jpg" alt="Jute">
+<span class="badge">Cash crops</span>
+<h3>Jute</h3>
+<p><b>Varieties:</b> White jute, Tossa jute</p>
+<p><b>Cultivation:</b> Sow seeds by broadcasting in March or April.</p>
+<p><b>Soil:</b> Fertile sandy loam or clay loam.</p>
+<p><b>Harvesting:</b> Cut the plants after 4 months and soak them in water to get the fibre.</p>
+<p><b>Nutrition:</b> Not a food crop.</p>
+<p><b>Uses:</b> Ropes, bags, cloth.</p>
+</div>
+</div>
+</section>
+<section id="pests" class="wrap">
+<h2>Pest Control Strategies</h2>
+<div class="grid">
+<div class="card">
+<h3>Identifying Pests and Diseases</h3>
+<ul>
+<li>Crops: Stem borer in rice, aphids on vegetables, blight on tomato.</li>
+<li>Trees: Fruit fly on mango, mealybugs on fruit trees.</li>
+<li>Livestock: Ticks, lice and worms in cattle and goats.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Integrated Pest Management</h3>
+<ul>
+<li>Preventive measures: Use clean seeds, rotate crops and keep the field clean.</li>
+<li>Biological controls: Use birds, ladybugs and spiders that eat pests.</li>
+<li>Organic remedies: Spray neem oil or soap water.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Monitoring and Treatment</h3>
+<ul>
+<li>Check the field every two or three days.</li>
+<li>Look for holes in leaves, spots and weak plants.</li>
+<li>Act early when you see the first signs.</li>
+<li>Use the mildest treatment first.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="contact" class="wrap alt">
+<h2>Contact an Expert</h2>
+<div class="contact">
+<form id="form" class="card">
+<label>Name<input type="text" id="name"></label>
+<label>Email<input type="email" id="email"></label>
+<label>Subject<input type="text" id="subject"></label>
+<label>Message<textarea id="message" rows="5"></textarea></label>
+<label>Attachment (optional)<input type="file" id="file"></label>
+<button type="submit">Send</button>
+<p id="result"></p>
+</form>
+<div class="card">
+<h3>Agricultural advisors</h3>
+<p>Email: advisor@agrihub.com</p>
+<p>Phone: +880 1234 567890</p>
+<p>Address: Agricultural Extension Office, Dhaka, Bangladesh</p>
+</div>
+</div>
+</section>
+<footer><p>Agricultural Information Hub</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
